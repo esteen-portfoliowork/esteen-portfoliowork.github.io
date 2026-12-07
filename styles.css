@@ -60,6 +60,24 @@ nav {
     color: #38bdf8;
 }
 
+.hero-buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
