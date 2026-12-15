@@ -209,3 +209,29 @@ footer {
         align-items: stretch;
     }
 }
+
+/* Ticket 02 — Allure Dashboard navigation */
+.btn-allure,
+.hero-buttons .btn-allure {
+    background: #0f766e;
+    color: #ffffff;
+    border: 1px solid #0f766e;
+    font-weight: bold;
+}
+
+.btn-allure:hover,
+.hero-buttons .btn-allure:hover {
+    background: #115e59;
+    border-color: #115e59;
+}
+
+.btn-allure:focus-visible {
+    outline: 3px solid #0f766e;
+    outline-offset: 3px;
+}
+
+.report-note {
+    color: #475569;
+    font-size: 0.875rem;
+    margin: 8px 5px 0;
+}
