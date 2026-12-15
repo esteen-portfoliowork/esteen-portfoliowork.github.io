@@ -445,3 +445,26 @@ main:focus-visible, #home:focus-visible {
 @media (max-width: 480px) {
     .nav-links a:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
+
+/* Ticket 07 — Featured project showcase */
+.project-showcase { padding: clamp(20px, 4vw, 40px); border-top: 4px solid #a83e32; }
+.project-kicker { color: #276749; font-weight: bold; font-size: .875rem; margin: 0; }
+.project-showcase h3 { font-size: clamp(1.4rem, 3vw, 2rem); color: #153d32; margin: 8px 0 12px; line-height: 1.25; }
+.project-showcase h4 { color: #153d32; font-size: 1.15rem; margin: 28px 0 12px; }
+.project-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.project-actions .btn { margin: 0; font-weight: bold; }
+.project-note { margin: 12px 0 0; }
+.project-stack { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
+.project-stack li { background: #e3f1e7; color: #153d32; border: 1px solid #a5c9b5; border-radius: 20px; padding: 5px 12px; }
+.project-capabilities { gap: 12px; }
+.project-feature { min-width: 0; padding: 16px; background: #f3f7f2; border: 1px solid #d9e6dc; border-radius: 10px; }
+.project-feature h5 { font-size: 1rem; color: #153d32; margin: 0 0 8px; }
+.project-feature p { margin: 0; }
+.project-demo { margin: 0; padding: clamp(12px, 3vw, 24px); background: #153d32; color: #e3f1e7; border-radius: 12px; }
+.project-flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; list-style-position: inside; padding: 0; margin: 0; }
+.project-flow li { min-width: 0; background: #245746; border: 1px solid #a5c9b5; border-radius: 8px; padding: 12px; }
+.project-flow strong { color: #ffb6a2; }
+.project-flow span { display: block; font-size: .9rem; margin-top: 6px; }
+.project-demo figcaption { font-size: .875rem; margin-top: 16px; }
+@media (max-width: 768px) { .project-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .project-flow { grid-template-columns: 1fr; } .project-actions { flex-direction: column; } .project-actions .btn { width: 100%; margin: 0; } }
