@@ -1,22 +1,26 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f5f6fa;
-    color: #2f3640;
+    background: #f3f7f2;
+    color: #243b32;
     line-height: 1.6;
 }
 
 .hero {
-    background: #0f172a;
+    background: #153d32;
     color: white;
-    padding: 40px 0;
+    padding: clamp(16px, 4vw, 40px) 0;
 }
 
 .hero-layout {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-columns: minmax(160px, 220px) minmax(0, 1fr);
     align-items: center;
-    gap: 48px;
+    gap: clamp(24px, 4vw, 48px);
 }
 
 .hero-content {
@@ -32,24 +36,26 @@ body {
 
 .hero-content h2 {
     margin: 0 0 16px;
-    color: #7dd3fc;
+    color: #ffb6a2;
     font-size: clamp(1.25rem, 3vw, 1.75rem);
 }
 
 .hero-content p {
     max-width: 65ch;
     margin: 0;
-    color: #e2e8f0;
+    color: #e3f1e7;
 }
 
 .container {
-    max-width: 1100px;
+    width: 100%;
+    max-width: 1140px;
     margin: auto;
-    padding: 40px 20px;
+    padding: clamp(24px, 4vw, 40px) clamp(16px, 3vw, 20px);
 }
 
 section {
     margin-bottom: 20px;
+    scroll-margin-top: 90px;
 }
 
 h1 {
@@ -58,11 +64,16 @@ h1 {
 }
 
 h2 {
-    color: #0f172a;
+    color: #153d32;
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+}
+
+h3 {
+    font-size: clamp(1.05rem, 1.8vw, 1.2rem);
 }
 
 nav {
-    background: #020617;
+    background: #0b2b22;
     position: sticky;
     top: 0;
     z-index: 100;
@@ -72,21 +83,36 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 16px;
+    padding-block: 12px;
 }
 
 .logo {
     color: white;
     font-weight: bold;
+    flex-shrink: 0;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px 12px;
+    min-width: 0;
 }
 
 .nav-links a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 8px;
+    margin: 0;
 }
 
 .nav-links a:hover {
-    color: #38bdf8;
+    color: #f49b85;
 }
 
 .hero-buttons {
@@ -105,40 +131,46 @@ nav {
     aspect-ratio: 1 / 1;
     object-fit: cover;
     border-radius: 50%;
-    border: 4px solid #38bdf8;
+    border: 4px solid #f49b85;
     box-shadow: 0 8px 24px rgba(0, 0, 0, .25);
 }
 
 .btn {
     display: inline-block;
-    background: #38bdf8;
-    color: white;
+    background: #f49b85;
+    color: #153d32;
     padding: 12px 20px;
+    max-width: 100%;
+    min-height: 44px;
+    text-align: center;
+    overflow-wrap: anywhere;
     text-decoration: none;
     border-radius: 8px;
     margin: 5px;
 }
 
 .btn:hover {
-    background: #0ea5e9;
+    background: #ffb6a2;
 }
 
 .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
     gap: 20px;
 }
 
 .card {
     background: white;
-    padding: 20px;
+    padding: clamp(16px, 2vw, 20px);
+    min-width: 0;
+    overflow-wrap: anywhere;
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(0,0,0,.1);
 }
 
 footer {
     text-align: center;
-    background: #0f172a;
+    background: #153d32;
     color: white;
     padding: 20px;
 }
@@ -152,27 +184,47 @@ footer {
 }
 
 .hero-buttons .btn-primary {
-    background: #38bdf8;
-    color: #0f172a;
+    background: #f49b85;
+    color: #153d32;
 }
 
 .hero-buttons .btn-primary:hover {
-    background: #7dd3fc;
+    background: #ffb6a2;
 }
 
 .hero-buttons .btn-secondary {
     background: transparent;
-    color: #e2e8f0;
-    border-color: #94a3b8;
+    color: #e3f1e7;
+    border-color: #a5c9b5;
 }
 
 .hero-buttons .btn-secondary:hover {
-    background: #1e293b;
+    background: #245746;
 }
 
 .hero-buttons .btn:focus-visible {
-    outline: 3px solid #f8fafc;
+    outline: 3px solid #fff4ed;
     outline-offset: 4px;
+}
+
+/* Responsive navigation: keep all links visible without JavaScript. */
+@media (max-width: 900px) {
+    nav {
+        position: static;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    section {
+        scroll-margin-top: 16px;
+    }
 }
 
 @media (max-width: 768px) {
@@ -187,7 +239,7 @@ footer {
     }
 
     .profile-image {
-        max-width: 160px;
+        max-width: clamp(120px, 28vw, 180px);
     }
 
     .hero-content {
@@ -207,31 +259,58 @@ footer {
     .hero-buttons {
         flex-direction: column;
         align-items: stretch;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .nav-links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 4px 8px;
+    }
+
+    .nav-links a {
+        justify-content: center;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    .card .btn {
+        display: block;
+        margin: 8px 0;
+    }
+
+    section {
+        margin-bottom: 8px;
     }
 }
 
 /* Ticket 02 — Allure Dashboard navigation */
 .btn-allure,
 .hero-buttons .btn-allure {
-    background: #0f766e;
+    background: #276749;
     color: #ffffff;
-    border: 1px solid #0f766e;
+    border: 1px solid #276749;
     font-weight: bold;
 }
 
 .btn-allure:hover,
 .hero-buttons .btn-allure:hover {
-    background: #115e59;
-    border-color: #115e59;
+    background: #1d5038;
+    border-color: #1d5038;
 }
 
 .btn-allure:focus-visible {
-    outline: 3px solid #0f766e;
+    outline: 3px solid #276749;
     outline-offset: 3px;
 }
 
 .report-note {
-    color: #475569;
+    color: #52685d;
     font-size: 0.875rem;
     margin: 8px 5px 0;
 }
@@ -239,19 +318,62 @@ footer {
 /* Ticket 03 — Unified QA Reporting Portal navigation */
 .btn-portal,
 .hero-buttons .btn-portal {
-    background: #1d4ed8;
+    background: #a83e32;
     color: #ffffff;
-    border: 1px solid #1d4ed8;
+    border: 1px solid #a83e32;
     font-weight: bold;
 }
 
 .btn-portal:hover,
 .hero-buttons .btn-portal:hover {
-    background: #1e40af;
-    border-color: #1e40af;
+    background: #873026;
+    border-color: #873026;
 }
 
 .btn-portal:focus-visible {
-    outline: 3px solid #1d4ed8;
+    outline: 3px solid #a83e32;
     outline-offset: 3px;
 }
+
+/* Ticket 04 — Shared responsive safeguards and focus indicators */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.hero-content,
+.logo,
+footer,
+section p,
+section li {
+    overflow-wrap: anywhere;
+}
+
+section ul {
+    padding-inline-start: 1.4em;
+}
+
+.btn:focus-visible {
+    outline: 3px solid #a83e32;
+    outline-offset: 3px;
+}
+
+.nav-links a:focus-visible {
+    outline: 2px solid #ffb6a2;
+    outline-offset: 2px;
+}
+
+/* Preserve the reporting button focus colors after the shared rule. */
+.btn-allure:focus-visible {
+    outline-color: #276749;
+}
+
+.hero-buttons .btn:focus-visible {
+    outline-color: #fff4ed;
+}
+
+/* Green and coral theme */
+.card { border: 1px solid #d9e6dc; }
+section a:not(.btn) { color: #276749; text-underline-offset: 3px; }
+section a:not(.btn):hover { color: #a83e32; }
+section a:not(.btn):focus-visible { outline: 3px solid #276749; outline-offset: 3px; }
