@@ -10,18 +10,19 @@
 
 <body>
 
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
     <nav aria-label="Main navigation">
         <div class="container nav-container">
 
-            <div class="logo">
-                Esteen Valdez
-            </div>
+            <a class="logo" href="#home">Esteen Valdez</a>
 
             <div class="nav-links">
                 <a href="#about">About</a>
                 <a href="#stack">Stack</a>
                 <a href="#knowledge">Knowledge</a>
                 <a href="#portfolio">QA Portfolio</a>
+                <a href="#featured-project">Featured Project</a>
                 <a href="#services">Services</a>
                 <a href="#contact">Contact</a>
             </div>
@@ -29,11 +30,11 @@
         </div>
     </nav>
 
-    <header class="hero">
+    <header class="hero" id="home" tabindex="-1">
         <div class="container hero-layout">
             <img
                 src="assets/profile-pic.jpg"
-                alt="Esteen Valdez"
+                alt="Portrait of Esteen Valdez, QA Automation Consultant"
                 class="profile-image"
                 width="220"
                 height="220">
@@ -55,20 +56,21 @@
                     <a class="btn btn-allure"
                        href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/allure/"
                        target="_blank"
-                       rel="noopener noreferrer">Allure Dashboard ↗</a>
+                       rel="noopener noreferrer">Allure Dashboard <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                     <a class="btn btn-portal"
                        href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/"
                        target="_blank"
-                       rel="noopener noreferrer">QA Reporting Portal ↗</a>
+                       rel="noopener noreferrer">QA Reporting Portal <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                 </div>
             </div>
         </div>
     </header>
 
-    <section id="about">
+    <main id="main-content" tabindex="-1">
+    <section id="about" aria-labelledby="about-heading">
         <div class="container">
 
-            <h2>About Me</h2>
+            <h2 id="about-heading">About Me</h2>
 
             <p>
                 I am a QA Automation Consultant specializing in
@@ -83,12 +85,12 @@
         </div>
     </section>
 
-    <section>
+    <section id="professional-summary" aria-labelledby="professional-summary-heading">
         <div class="container">
 
             <div class="card">
 
-                <h2>Professional Summary</h2>
+                <h2 id="professional-summary-heading">Professional Summary</h2>
 
                 <p>
                     QA Automation Consultant with experience in designing
@@ -105,10 +107,10 @@
         </div>
     </section>
 
-    <section>
+    <section id="certifications-learning" aria-labelledby="certifications-learning-heading">
         <div class="container">
 
-            <h2>Certifications & Learning</h2>
+            <h2 id="certifications-learning-heading">Certifications & Learning</h2>
 
             <ul>
                 <li>Continuous Learning in Playwright Automation</li>
@@ -124,10 +126,10 @@
         </div>
     </section>
 
-    <section id="stack">
+    <section id="stack" aria-labelledby="stack-heading">
         <div class="container">
 
-            <h2>Technical Stack</h2>
+            <h2 id="stack-heading">Technical Stack</h2>
 
             <div class="grid">
 
@@ -175,10 +177,10 @@
         </div>
     </section>
 
-    <section id="knowledge">
+    <section id="knowledge" aria-labelledby="knowledge-heading">
         <div class="container">
 
-            <h2>Knowledge Areas</h2>
+            <h2 id="knowledge-heading">Knowledge Areas</h2>
 
             <div class="grid">
 
@@ -221,10 +223,10 @@
         </div>
     </section>
 
-    <section id="portfolio">
+    <section id="portfolio" aria-labelledby="portfolio-heading">
         <div class="container">
 
-            <h2>QA Automation Portfolio</h2>
+            <h2 id="portfolio-heading">QA Automation Portfolio</h2>
 
             <p>
                 A collection of automation frameworks, reporting
@@ -247,9 +249,8 @@
 
                     <a class="btn"
                     href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript"
-                    target="_blank">
-                    View Repository
-                    </a>
+                    target="_blank" rel="noopener noreferrer">
+                    View Repository <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                 </div>
 
                 <div class="card">
@@ -266,8 +267,7 @@
                        href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/allure/"
                        target="_blank"
                        rel="noopener noreferrer">
-                        View Allure Dashboard ↗
-                    </a>
+                        View Allure Dashboard <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                     <p class="report-note">Publication and live link verification pending.</p>
                 </div>
 
@@ -294,7 +294,7 @@
                     <a class="btn btn-portal"
                        href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/"
                        target="_blank"
-                       rel="noopener noreferrer">View QA Reporting Portal ↗</a>
+                       rel="noopener noreferrer">View QA Reporting Portal <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                     <p class="report-note">Publication and live link verification pending.</p>
                 </div>
 
@@ -309,10 +309,9 @@
                     </p>
 
                     <a class="btn"
-                    href="https://github.com/esteen-portfoliowork/YOUR-REPOSITORY/actions"
-                    target="_blank">
-                    View Workflows
-                    </a>
+                    href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions"
+                    target="_blank" rel="noopener noreferrer">
+                    View Workflows <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                 </div>
 
             </div>
@@ -320,10 +319,10 @@
         </div>
     </section>
 
-    <section id="featured-project">
+    <section id="featured-project" aria-labelledby="featured-project-heading">
         <div class="container">
 
-            <h2>Featured Project</h2>
+            <h2 id="featured-project-heading">Featured Project</h2>
 
             <div class="card">
 
@@ -354,10 +353,10 @@
         </div>
     </section>
 
-    <section id="services">
+    <section id="services" aria-labelledby="services-heading">
         <div class="container">
 
-            <h2>How I Can Help</h2>
+            <h2 id="services-heading">How I Can Help</h2>
 
             <div class="grid">
 
@@ -394,10 +393,10 @@
         </div>
     </section>
 
-    <section>
+    <section id="currently-exploring" aria-labelledby="currently-exploring-heading">
         <div class="container">
 
-            <h2>Currently Exploring</h2>
+            <h2 id="currently-exploring-heading">Currently Exploring</h2>
 
             <ul>
                 <li>Advanced Playwright Framework Design</li>
@@ -410,10 +409,10 @@
         </div>
     </section>
 
-    <section>
+    <section id="portfolio-highlights" aria-labelledby="portfolio-highlights-heading">
         <div class="container">
 
-            <h2>Portfolio Highlights</h2>
+            <h2 id="portfolio-highlights-heading">Portfolio Highlights</h2>
 
             <div class="grid">
 
@@ -446,10 +445,10 @@
         </div>
     </section>
 
-    <section>
+    <section id="portfolio-roadmap" aria-labelledby="portfolio-roadmap-heading">
         <div class="container">
 
-            <h2>Current Portfolio Roadmap</h2>
+            <h2 id="portfolio-roadmap-heading">Current Portfolio Roadmap</h2>
 
             <div class="grid">
 
@@ -482,12 +481,12 @@
         </div>
     </section>
 
-    <section>
+    <section id="opportunities" aria-labelledby="opportunities-heading">
         <div class="container">
 
             <div class="card">
 
-                <h2>Open to Opportunities</h2>
+                <h2 id="opportunities-heading">Open to Opportunities</h2>
 
                 <p>
                     I am interested in QA Automation,
@@ -503,10 +502,10 @@
         </div>
     </section>
 
-    <section id="contact">
+    <section id="contact" aria-labelledby="contact-heading">
         <div class="container">
 
-            <h2>Let's Work Together</h2>
+            <h2 id="contact-heading">Let's Work Together</h2>
 
             <p>
                 Looking for support in Test Automation, Playwright Framework Development,
@@ -526,22 +525,22 @@
 
                 <p>
                     💼 LinkedIn:
-                    <a href="https://linkedin.com/in/esteenvaldez24" target="_blank">
-                        linkedin.com/in/esteenvaldez24
-                    </a>
+                    <a href="https://linkedin.com/in/esteenvaldez24" target="_blank" rel="noopener noreferrer">
+                        linkedin.com/in/esteenvaldez24 <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                 </p>
 
                 <p>
                     🐙 GitHub:
-                    <a href="https://github.com/esteen-portfoliowork" target="_blank">
-                        github.com/esteen-portfoliowork
-                    </a>
+                    <a href="https://github.com/esteen-portfoliowork" target="_blank" rel="noopener noreferrer">
+                        github.com/esteen-portfoliowork <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                 </p>
 
             </div>
 
         </div>
     </section>
+
+    </main>
 
     <footer>
 
