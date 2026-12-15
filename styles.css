@@ -235,3 +235,23 @@ footer {
     font-size: 0.875rem;
     margin: 8px 5px 0;
 }
+
+/* Ticket 03 — Unified QA Reporting Portal navigation */
+.btn-portal,
+.hero-buttons .btn-portal {
+    background: #1d4ed8;
+    color: #ffffff;
+    border: 1px solid #1d4ed8;
+    font-weight: bold;
+}
+
+.btn-portal:hover,
+.hero-buttons .btn-portal:hover {
+    background: #1e40af;
+    border-color: #1e40af;
+}
+
+.btn-portal:focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 3px;
+}
