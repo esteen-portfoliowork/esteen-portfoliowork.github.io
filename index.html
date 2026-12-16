@@ -23,6 +23,7 @@
                 <a href="#knowledge">Knowledge</a>
                 <a href="#portfolio">QA Portfolio</a>
                 <a href="#featured-project">Featured Project</a>
+                <a href="#framework-architecture">Architecture</a>
                 <a href="#services">Services</a>
                 <a href="#contact">Contact</a>
             </div>
@@ -348,8 +349,140 @@
                     <li>✅ Quality Gates</li>
                 </ul>
 
+                <a class="btn" href="#framework-architecture">Explore Framework Architecture</a>
+
             </div>
 
+        </div>
+    </section>
+
+    <section id="framework-architecture" aria-labelledby="framework-architecture-heading">
+        <div class="container">
+            <h2 id="framework-architecture-heading">Framework Architecture</h2>
+            <p>How browser tests become execution evidence, quality signals and release governance reports.</p>
+
+            <article class="card architecture-showcase">
+                <h3>Page Object Model</h3>
+                <p>The SauceDemo filter specification separates test orchestration, page interactions, test data and validation. Playwright supplies the browser page to the page objects.</p>
+                <figure class="architecture-figure">
+                    <div class="architecture-steps">
+                        <div class="architecture-node">
+                            <strong>Test specification</strong>
+                            <code>tests/sauce-demo/filter.spec.js</code>
+                            <p>Defines tagged filter scenarios and orchestrates the test.</p>
+                        </div>
+                        <div class="architecture-arrow" aria-hidden="true">↓</div>
+                        <div class="architecture-branches">
+                            <div class="architecture-node">
+                                <strong>Page objects</strong>
+                                <code>LoginPage · InventoryPage</code>
+                                <p>Login, filter selection and product retrieval.</p>
+                            </div>
+                            <div class="architecture-node">
+                                <strong>Test data</strong>
+                                <code>filterOptions</code>
+                                <p>Reusable filter values.</p>
+                            </div>
+                            <div class="architecture-node">
+                                <strong>Validation</strong>
+                                <code>InventoryValidation</code>
+                                <p>Checks the selected filter and item order.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <figcaption>Example based on the filter specification in the reviewed repository snapshot. Page objects, data and validation are dependencies of the test, not sequential pipeline stages.</figcaption>
+                </figure>
+
+                <h3>Validation and quality intelligence pipeline</h3>
+                <p>The regular Playwright validation workflow runs application tests and generates reporting datasets. Report generation, release policy and application deployment authorization are different responsibilities.</p>
+                <figure class="architecture-figure">
+                    <div class="architecture-steps">
+                        <div class="architecture-node">
+                            <strong>CI/CD validation</strong>
+                            <code>playwright-test.yml</code>
+                            <p>Push, pull request and manual validation; execute Playwright tests.</p>
+                        </div>
+                        <div class="architecture-arrow" aria-hidden="true">↓</div>
+                        <div class="architecture-node">
+                            <strong>Execution evidence</strong>
+                            <code>playwright-report/results.json · allure-results/</code>
+                            <p>Structured Playwright results and separate Allure evidence.</p>
+                        </div>
+                        <div class="architecture-arrow" aria-hidden="true">↓</div>
+                        <div class="architecture-branches architecture-two">
+                            <div class="architecture-lane">
+                                <h4>Structured reporting</h4>
+                                <ol class="architecture-list">
+                                    <li><strong>Analytics and risk</strong><span>Execution metrics, historical trends, module health, risk and release readiness.</span></li>
+                                    <li><strong>Quality gate evaluation</strong><span>Evaluate configured criteria and retain the decision as a separate result.</span></li>
+                                    <li><strong>Release governance</strong><span>Combine quality evidence and policy decisions. Enforcement is distinct from report generation.</span></li>
+                                    <li><strong>Dashboard data adapter</strong><span>Normalize reports into <code>site/data/dashboard.json</code> and validate the frontend contract where enabled.</span></li>
+                                </ol>
+                            </div>
+                            <div class="architecture-lane">
+                                <h4>Allure reporting</h4>
+                                <ol class="architecture-list">
+                                    <li><strong>Collect Allure results</strong><span>Test statuses, steps and available evidence attachments.</span></li>
+                                    <li><strong>Generate HTML</strong><span>Allure CLI transforms results into <code>allure-report/</code> when results exist.</span></li>
+                                    <li><strong>Retain report artifact</strong><span>Execution-level report evidence for investigation.</span></li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                    <figcaption>Logical data flow, not an exact GitHub Actions job dependency graph. The governance report informs release review; the QA portal does not authorize or automatically deploy applications.</figcaption>
+                </figure>
+
+                <h3>Official execution and publication</h3>
+                <figure class="architecture-figure">
+                    <div class="architecture-steps">
+                        <div class="architecture-node">
+                            <strong>Scheduled run or release tag (v*)</strong>
+                            <code>official-reporting.yml</code>
+                            <p>Validate official execution, publication and historical-retention eligibility; verify source revision.</p>
+                        </div>
+                        <div class="architecture-arrow" aria-hidden="true">↓</div>
+                        <div class="architecture-branches">
+                            <div class="architecture-node"><strong>End-to-end</strong><p>Playwright results, analytics, standardized report and Allure HTML when available.</p></div>
+                            <div class="architecture-node"><strong>Reporting integration</strong><p>Reporting pipeline and data-consistency validation; standardized report.</p></div>
+                            <div class="architecture-node"><strong>Reporting portal</strong><p>Portal regression validation; standardized report.</p></div>
+                        </div>
+                        <p class="architecture-shared"><code>reusable-official-suite.yml</code> runs the three suite jobs against the selected revision.</p>
+                        <div class="architecture-arrow" aria-hidden="true">↓</div>
+                        <div class="architecture-node">
+                            <strong>Aggregate official suite artifacts</strong>
+                            <code>multi-suite-manifest.json</code>
+                            <p>Record suite status, availability, source identity and reporting readiness.</p>
+                        </div>
+                        <div class="architecture-arrow" aria-hidden="true">↓</div>
+                        <div class="architecture-planned">
+                            <h4>Target publication and history</h4>
+                            <p>Validated official datasets and report artifacts are intended to feed the public reporting platforms and official history. This final integration is not verified as deployed.</p>
+                            <div class="architecture-branches architecture-two">
+                                <div class="architecture-node"><strong>QA Reporting Portal</strong><p>Unified execution results, trends, analytics and governance.</p></div>
+                                <div class="architecture-node"><strong>Allure Dashboard</strong><p>Detailed execution evidence from official end-to-end runs.</p></div>
+                            </div>
+                        </div>
+                    </div>
+                    <figcaption>Solid nodes represent components present in the reviewed snapshot; the dashed publication area represents the intended official-only publishing integration, not verified production behavior.</figcaption>
+                </figure>
+
+                <aside class="architecture-status" aria-label="Publication status">
+                    <h3>Publication status in reviewed snapshot</h3>
+                    <ul>
+                        <li>The official workflow aggregates suite artifacts and generates a manifest.</li>
+                        <li>The GitHub Pages deployment job is disabled while official dashboard publication is being developed.</li>
+                        <li>A separate Allure workflow has a manual publication path; the official-only hosting and history strategy still needs verification.</li>
+                    </ul>
+                </aside>
+
+                <h3>Architecture documentation</h3>
+                <p>Explore component responsibilities, source file mappings, reporting boundaries and verification notes.</p>
+                <div class="architecture-actions">
+                    <a class="btn" href="docs/framework-architecture.md" download>Download architecture guide</a>
+                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/blob/main/docs/reporting/dashboard-architecture.md" target="_blank" rel="noopener noreferrer">Repository dashboard architecture <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions" target="_blank" rel="noopener noreferrer">View CI/CD workflows <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+                </div>
+            </article>
         </div>
     </section>
 

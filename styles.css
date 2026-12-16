@@ -468,3 +468,44 @@ main:focus-visible, #home:focus-visible {
 .project-demo figcaption { font-size: .875rem; margin-top: 16px; }
 @media (max-width: 768px) { .project-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .project-flow { grid-template-columns: 1fr; } .project-actions { flex-direction: column; } .project-actions .btn { width: 100%; margin: 0; } }
+
+/* Ticket 08 — Framework architecture */
+.architecture-showcase { padding: clamp(20px, 4vw, 40px); border-top: 4px solid #a83e32; }
+.architecture-showcase h3 { margin: 30px 0 8px; color: #153d32; font-size: clamp(1.2rem, 2.4vw, 1.5rem); }
+.architecture-showcase > h3:first-child { margin-top: 0; }
+.architecture-figure { margin: 16px 0 28px; padding: clamp(12px, 3vw, 24px); border: 1px solid #d9e6dc; background: #f3f7f2; border-radius: 12px; }
+.architecture-steps { display: grid; gap: 10px; min-width: 0; }
+.architecture-node { min-width: 0; padding: 14px; background: #fff; border: 1px solid #a5c9b5; border-left: 4px solid #276749; border-radius: 8px; }
+.architecture-node strong { display: block; color: #153d32; }
+.architecture-node p { margin: 8px 0 0; }
+.architecture-showcase code { font-size: .88em; overflow-wrap: anywhere; }
+.architecture-arrow { text-align: center; color: #a83e32; font-size: 1.5rem; font-weight: bold; line-height: 1; }
+.architecture-branches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.architecture-two { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.architecture-lane { min-width: 0; padding: 14px; background: #e3f1e7; border: 1px solid #a5c9b5; border-radius: 8px; }
+.architecture-lane h4, .architecture-planned h4 { color: #153d32; margin: 0 0 12px; }
+.architecture-list { padding-left: 1.4em; margin: 0; }
+.architecture-list li + li { margin-top: 14px; }
+.architecture-list span { display: block; margin-top: 4px; }
+.architecture-shared { text-align: center; margin: 0; font-size: .9rem; }
+.architecture-planned { border: 2px dashed #a83e32; border-radius: 8px; padding: 14px; background: #fff4ed; min-width: 0; }
+.architecture-planned .architecture-node { border-left-color: #a83e32; }
+.architecture-figure figcaption { margin-top: 14px; color: #52685d; font-size: .875rem; }
+.architecture-status { background: #fff4ed; padding: 16px; border-left: 4px solid #a83e32; border-radius: 8px; }
+.architecture-status h3 { margin-top: 0; }
+.architecture-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.architecture-actions .btn { margin: 0; font-weight: bold; }
+/* The additional navigation link needs more space on medium screens. */
+@media (max-width: 1200px) {
+    nav { position: static; }
+    .nav-container { flex-direction: column; gap: 4px; }
+    .nav-links { justify-content: center; }
+    #home, #main-content, main section { scroll-margin-top: 16px; }
+}
+@media (max-width: 768px) {
+    .architecture-branches, .architecture-two { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+    .architecture-actions { flex-direction: column; }
+    .architecture-actions .btn { width: 100%; }
+}
