@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Esteen Valdez | QA Automation Consultant</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="assets/js/project-status.js" defer></script>
 </head>
 
 <body>
@@ -24,6 +25,7 @@
                 <a href="#portfolio">QA Portfolio</a>
                 <a href="#featured-project">Featured Project</a>
                 <a href="#framework-architecture">Architecture</a>
+                <a href="#project-status">Project Status</a>
                 <a href="#services">Services</a>
                 <a href="#contact">Contact</a>
             </div>
@@ -483,6 +485,55 @@
                     <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions" target="_blank" rel="noopener noreferrer">View CI/CD workflows <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
                 </div>
             </article>
+        </div>
+    </section>
+
+    <section id="project-status" aria-labelledby="project-status-heading">
+        <div class="container">
+            <h2 id="project-status-heading">Project Release &amp; Execution Status</h2>
+            <p>Release information, GitHub Actions status and published official test evidence are retrieved independently.</p>
+            <div class="grid project-status-grid">
+                <article class="card status-card">
+                    <h3>Latest stable release</h3>
+                    <p id="release-version" class="status-value">Unavailable</p>
+                    <p id="release-detail" class="status-description">Release information has not been retrieved.</p>
+                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/releases" target="_blank" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+                </article>
+                <article class="card status-card">
+                    <h3>Official reporting workflow</h3>
+                    <p><span id="workflow-status" class="status-pill" data-tone="neutral">Unavailable</span></p>
+                    <p id="workflow-detail" class="status-description">Workflow status has not been retrieved.</p>
+                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions/workflows/official-reporting.yml" target="_blank" rel="noopener noreferrer">View official workflow <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+                </article>
+                <article class="card status-card status-publication">
+                    <h3>Latest published official test evidence</h3>
+                    <p><span id="publication-status" class="status-pill" data-tone="neutral">Unavailable</span></p>
+                    <p id="publication-detail" class="status-description">No verified published execution data retrieved.</p>
+                    <dl class="status-facts">
+                        <div><dt>Execution type</dt><dd id="publication-type">—</dd></div>
+                        <div><dt>Run / attempt</dt><dd id="publication-run">—</dd></div>
+                        <div><dt>Release tag</dt><dd id="publication-tag">—</dd></div>
+                        <div><dt>First suite start (UTC)</dt><dd id="publication-start">—</dd></div>
+                        <div><dt>Last suite completion (UTC)</dt><dd id="publication-end">—</dd></div>
+                        <div><dt>Dataset preparation (UTC)</dt><dd id="publication-prepared">—</dd></div>
+                    </dl>
+                    <ul class="status-suite-list" aria-label="Official suite results">
+                        <li>End-to-end <strong id="suite-end-to-end">Unavailable</strong></li>
+                        <li>Reporting integration <strong id="suite-reporting-integration">Unavailable</strong></li>
+                        <li>Reporting portal <strong id="suite-reporting-portal">Unavailable</strong></li>
+                    </ul>
+                    <div class="architecture-actions">
+                        <a class="btn btn-portal" href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/" target="_blank" rel="noopener noreferrer">QA Reporting Portal <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+                        <a class="btn btn-allure" href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/allure/" target="_blank" rel="noopener noreferrer">Allure Dashboard <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+                        <a id="publication-link" class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions/workflows/official-reporting.yml" target="_blank" rel="noopener noreferrer" hidden>View source run <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
+                    </div>
+                </article>
+            </div>
+            <p id="status-freshness" class="status-description" role="status" aria-live="polite">Status retrieval requires JavaScript and public data sources. Links remain available.</p>
+            <div class="status-controls">
+                <button id="status-refresh" class="btn" type="button" hidden>Refresh status</button>
+                <a href="docs/project-status.md" download>Download status integration guide</a>
+            </div>
         </div>
     </section>
 

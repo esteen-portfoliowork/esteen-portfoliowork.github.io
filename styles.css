@@ -509,3 +509,41 @@ main:focus-visible, #home:focus-visible {
     .architecture-actions { flex-direction: column; }
     .architecture-actions .btn { width: 100%; }
 }
+
+/* Ticket 09 — Project release and execution status */
+.project-status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.status-card { border-top: 4px solid #276749; padding: clamp(16px, 3vw, 28px); }
+.status-card h3 { margin-top: 0; color: #153d32; }
+.status-publication { grid-column: 1 / -1; border-top-color: #a83e32; }
+.status-value { font-size: clamp(1.35rem, 3vw, 2rem); font-weight: bold; color: #153d32; margin: 8px 0; overflow-wrap: anywhere; }
+.status-description { color: #52685d; font-size: .9rem; overflow-wrap: anywhere; }
+.status-pill { display: inline-block; padding: 5px 12px; border-radius: 20px; font-weight: bold; background: #e3f1e7; color: #153d32; }
+.status-pill[data-tone="success"] { background: #276749; color: white; }
+.status-pill[data-tone="failure"] { background: #a83e32; color: white; }
+.status-pill[data-tone="warning"] { background: #fff4ed; color: #873026; border: 1px solid #a83e32; }
+.status-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.status-facts div { background: #f3f7f2; padding: 12px; border-radius: 8px; min-width: 0; }
+.status-facts dt { color: #52685d; font-size: .85rem; }
+.status-facts dd { font-weight: bold; margin: 4px 0 0; overflow-wrap: anywhere; }
+.status-suite-list { padding-left: 1.4em; }
+.status-suite-list li { margin-block: 8px; }
+.status-suite-list strong { margin-left: 8px; }
+.status-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+.status-controls button { border: 0; font: inherit; font-weight: bold; cursor: pointer; }
+.status-controls button:disabled { cursor: wait; opacity: .75; }
+.status-controls button:focus-visible { outline: 3px solid #153d32; outline-offset: 3px; }
+#project-status [hidden] { display: none !important; }
+@media (max-width: 768px) {
+    .project-status-grid, .status-facts { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 480px) {
+    .status-card .btn, .status-controls button { width: 100%; margin: 8px 0; }
+}
+
+/* Additional Project Status navigation item needs room at intermediate widths. */
+@media (max-width: 1350px) {
+    nav { position: static; }
+    .nav-container { flex-direction: column; gap: 4px; }
+    .nav-links { justify-content: center; }
+    #home, #main-content, main section { scroll-margin-top: 16px; }
+}
