@@ -547,3 +547,186 @@ main:focus-visible, #home:focus-visible {
     .nav-links { justify-content: center; }
     #home, #main-content, main section { scroll-margin-top: 16px; }
 }
+
+/* ==========================================
+   HOME SECTION ENHANCEMENTS
+   ========================================== */
+
+/* Hero Layout */
+
+.hero {
+    background: #153d32;
+    color: #ffffff;
+    padding: clamp(40px, 6vw, 80px) 0;
+}
+
+/* Greeting */
+
+.hero-greeting {
+    color: #ffb6a2;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Name */
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+/* Professional Role */
+
+.hero-role {
+    font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+    font-weight: 600;
+    color: #ffb6a2;
+    margin-bottom: 20px;
+}
+
+/* Professional Tagline */
+
+.hero-content .hero-tagline {
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    line-height: 1.35;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 24px;
+    max-width: 650px;
+}
+
+/* Introduction */
+
+.hero-content .hero-description {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #e3f1e7;
+    max-width: 650px;
+    margin-bottom: 16px;
+}
+
+/* Action Buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.hero-buttons .btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.hero-buttons .btn:hover {
+    transform: translateY(-2px);
+}
+
+/* Specialization Badges */
+
+.hero-specializations {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.hero-specializations span {
+    display: inline-flex;
+    align-items: center;
+
+    background: #245746;
+    color: #e3f1e7;
+
+    border: 1px solid #a5c9b5;
+    border-radius: 20px;
+
+    padding: 8px 14px;
+
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content .hero-tagline {
+        margin-inline: auto;
+    }
+
+    .hero-content .hero-description {
+        margin-inline: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-specializations {
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero-content .hero-tagline {
+        font-size: 1.3rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .hero-specializations {
+        gap: 8px;
+    }
+
+    .hero-specializations span {
+        font-size: 0.8rem;
+        text-align: center;
+    }
+
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-buttons .btn {
+        transition: none;
+    }
+
+    .hero-buttons .btn:hover {
+        transform: none;
+    }
+
+}
