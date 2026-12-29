@@ -1,769 +1,131 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Esteen Valdez | QA Automation Consultant</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="assets/js/project-status.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Esteen Valdez | QA Automation &amp; Quality Engineering Consultant</title>
+  <meta name="description" content="Esteen Valdez — QA automation and quality engineering consulting, with practical framework projects, CI/CD integration, quality reporting, and test strategy.">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
-<body>
-
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-
-    <nav aria-label="Main navigation">
-        <div class="container nav-container">
-
-            <a class="logo" href="#home">Esteen Valdez</a>
-
-            <div class="nav-links">
-                <a href="#about">About</a>
-                <a href="#stack">Stack</a>
-                <a href="#knowledge">Knowledge</a>
-                <a href="#portfolio">QA Portfolio</a>
-                <a href="#featured-project">Featured Project</a>
-                <a href="#framework-architecture">Architecture</a>
-                <a href="#project-status">Project Status</a>
-                <a href="#services">Services</a>
-                <a href="#contact">Contact</a>
-            </div>
-
+<body class="portfolio-home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <nav class="portfolio-nav" aria-label="Main navigation">
+    <div class="container nav-container">
+      <a class="logo" href="#home">Esteen <span>Valdez</span></a>
+      <div class="nav-links">
+        <a href="#services">Services</a><a href="#portfolio">Projects</a><a href="#clients">Client work</a><a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Discuss a project</a>
+      </div>
+    </div>
+  </nav>
+  <main id="main-content" tabindex="-1">
+    <header class="home-hero" id="home">
+      <div class="container home-hero-grid">
+        <div class="portrait-wrap">
+          <img src="assets/profile-pic.jpg" alt="Portrait of Esteen Valdez" class="home-portrait" width="220" height="220">
+          <div class="portrait-caption">Esteen Valdez <span>QA Automation Consultant</span></div>
         </div>
-    </nav>
-
-    <!-- HOME SECTION -->
-    <header class="hero" id="home" tabindex="-1">
-        <div class="container hero-layout">
-            <!-- Profile Image -->
-            <img
-                src="assets/profile-pic.jpg"
-                alt="Portrait of Esteen Valdez"
-                class="profile-image"
-                width="220"
-                height="220"
-            >
-            <!-- Hero Content -->
-            <div class="hero-content">
-                <p class="hero-greeting">
-                    Hello, I'm
-                </p>
-                <h1>Esteen Valdez</h1>
-                <p class="hero-role">
-                    QA Automation Consultant
-                </p>
-                <h2 class="hero-tagline">
-                    Building Scalable Test Automation.
-                    Engineering Software Quality.
-                </h2>
-                <p class="hero-description">
-                    I design and develop maintainable test
-                    automation frameworks, integrate automated
-                    testing into CI/CD pipelines, and build
-                    quality reporting solutions that help
-                    engineering teams deliver reliable software.
-                </p>
-                <p class="hero-description">
-                    My work focuses on Playwright automation,
-                    framework architecture, quality analytics,
-                    automated reporting, and release governance.
-                </p>
-                <!-- Primary Actions -->
-                <div class="hero-buttons">
-                    <a
-                        class="btn btn-primary"
-                        href="#portfolio">
-                        Explore My Work
-                    </a>
-                    <a
-                        class="btn btn-secondary"
-                        href="#about">
-                        About Me
-                    </a>
-                    <a
-                        class="btn btn-secondary"
-                        href="#contact">
-                        Contact Me
-                    </a>
-                </div>
-                <!-- Specializations -->
-                <div
-                    class="hero-specializations"
-                    aria-label="Areas of specialization">
-                    <span>Test Automation Engineering</span>
-                    <span>CI/CD &amp; Quality Integration</span>
-                    <span>Quality Analytics &amp; Release Governance</span>
-                </div>
-            </div>
+        <div class="home-hero-copy">
+          <p class="eyebrow">Esteen Valdez · QA Automation Consultant</p>
+          <h1>Build confidence into every release.</h1>
+          <p class="hero-intro">I help teams establish maintainable test automation, integrate quality checks into CI/CD, and turn test results into actionable release evidence.</p>
+          <div class="home-actions">
+            <a class="home-button coral-button" href="#contact">Discuss your QA needs <span aria-hidden="true">↗</span></a>
+            <a class="home-button light-outline" href="#portfolio">Explore my work</a>
+          </div>
+          <div class="hero-focus">
+            <span>Automation frameworks</span><span>CI/CD &amp; reporting</span><span>Quality engineering</span>
+          </div>
         </div>
+      </div>
     </header>
-
-    <main id="main-content" tabindex="-1">
-    <section id="about" aria-labelledby="about-heading">
-        <div class="container">
-
-            <h2 id="about-heading">About Me</h2>
-
-            <p>
-                I am a QA Automation Consultant specializing in
-                test automation, quality engineering, continuous integration,
-                and release quality analysis.
-
-                My focus is designing maintainable automation frameworks,
-                improving release confidence, and building intelligent
-                quality reporting solutions for modern software delivery teams.
-            </p>
-
+    <section class="home-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-intro">
+          <div><p class="eyebrow">Consulting services</p><h2 id="services-heading">How I can help your team</h2></div>
+          <p>Start with your risks and release goals, then choose the right testing approach for your product.</p>
         </div>
+        <div class="service-grid">
+          <article class="home-card service-card"><h3>Test automation frameworks</h3><p>Design or improve maintainable UI automation with reusable components, consistent test data, and clear test execution.</p><p class="deliverable"><strong>Deliverable:</strong> framework foundation, prioritized automated scenarios, setup documentation.</p></article>
+          <article class="home-card service-card"><h3>CI/CD &amp; continuous testing</h3><p>Integrate automated tests into your delivery pipeline and make validation results accessible to the team.</p><p class="deliverable"><strong>Deliverable:</strong> workflow configuration, test execution policy, reporting integration.</p></article>
+          <article class="home-card service-card"><h3>Quality reporting &amp; release readiness</h3><p>Make test results, risk signals, quality gates and trends easier to interpret when assessing a release.</p><p class="deliverable"><strong>Deliverable:</strong> quality reports, dashboard recommendations, release criteria.</p></article>
+          <article class="home-card service-card"><h3>QA assessment &amp; test strategy</h3><p>Review existing testing practices, identify coverage gaps and prioritize a practical improvement roadmap.</p><p class="deliverable"><strong>Deliverable:</strong> test strategy, risk-based priorities and recommended next steps.</p></article>
+        </div>
+      </div>
     </section>
-
-    <section id="professional-summary" aria-labelledby="professional-summary-heading">
-        <div class="container">
-
-            <div class="card">
-
-                <h2 id="professional-summary-heading">Professional Summary</h2>
-
-                <p>
-                    QA Automation Consultant with experience in designing
-                    scalable test automation frameworks, implementing CI/CD
-                    pipelines, and building quality engineering solutions.
-
-                    Passionate about Playwright automation, quality analytics,
-                    release governance, reporting dashboards, and continuous
-                    improvement of software delivery processes.
-                </p>
-
+    <section class="home-section project-section" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="container">
+        <div class="section-intro">
+          <div><p class="eyebrow">Technical portfolio</p><h2 id="portfolio-heading">Explore my QA projects</h2></div>
+          <p>A growing collection of independent QA projects. Each published project has its own overview, repository, and supporting evidence.</p>
+        </div>
+        <article class="flagship home-card" id="featured-project">
+          <div class="flagship-copy">
+            <div class="project-labels"><span class="project-status active">Featured project</span><span>Web automation</span></div>
+            <h3>Playwright · JavaScript</h3>
+            <p>My flagship automation framework brings browser testing, Page Object Model, GitHub Actions, unified reporting, quality analytics and release governance together.</p>
+            <ul class="tag-list" aria-label="Playwright project technologies"><li>Playwright</li><li>JavaScript</li><li>GitHub Actions</li><li>Allure</li></ul>
+            <div class="home-actions">
+              <a class="home-button green-button" href="projects/playwright-javascript.html">View project <span aria-hidden="true">↗</span></a>
+              <a class="home-button outline-button" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
             </div>
-
+          </div>
+          <div class="flagship-evidence">
+            <h4>Explore the framework evidence</h4>
+            <a id="framework-architecture" href="projects/playwright-javascript.html#framework-architecture"><span>Technical architecture</span><span aria-hidden="true">↗</span></a>
+            <a id="project-status" href="projects/playwright-javascript.html#project-status"><span>Release &amp; execution status</span><span aria-hidden="true">↗</span></a>
+            <a href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/" target="_blank" rel="noopener noreferrer"><span>QA Reporting Portal<span class="sr-only"> (opens in a new tab)</span></span><span aria-hidden="true">↗</span></a>
+            <a href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/allure/" target="_blank" rel="noopener noreferrer"><span>Allure Dashboard<span class="sr-only"> (opens in a new tab)</span></span><span aria-hidden="true">↗</span></a>
+            <p class="evidence-note">Report availability depends on official publication.</p>
+          </div>
+        </article>
+        <div class="project-directory">
+          <!-- When a project page is ready, replace its project-pending span with an actual link and update the status. -->
+          <article class="home-card project-card" id="robot-framework"><div class="project-labels"><span class="project-status planned">Planned</span><span>Keyword-driven testing</span></div><h3>Robot Framework</h3><p>Planned project for reusable keyword-driven test suites, resource files, and readable execution reports.</p><span class="project-pending">Project page planned</span></article>
+          <article class="home-card project-card" id="cypress"><div class="project-labels"><span class="project-status planned">Planned</span><span>Web automation</span></div><h3>Cypress</h3><p>Planned project for browser-based end-to-end and component testing, fixtures, and CI execution.</p><span class="project-pending">Project page planned</span></article>
+          <article class="home-card project-card" id="mobile-automation"><div class="project-labels"><span class="project-status planned">Planned</span><span>Mobile testing</span></div><h3>Mobile automation</h3><p>Planned project for mobile journeys, device-aware test execution and repeatable regression scenarios.</p><span class="project-pending">Project page planned</span></article>
+          <article class="home-card project-card" id="api-automation"><div class="project-labels"><span class="project-status planned">Planned</span><span>API testing</span></div><h3>API automation</h3><p>Planned project for service validation, response assertions, negative scenarios and API regression coverage.</p><span class="project-pending">Project page planned</span></article>
+          <article class="home-card project-card" id="manual-testing"><div class="project-labels"><span class="project-status planned">Planned</span><span>Test design</span></div><h3>Manual testing</h3><p>Planned project for risk-based test plans, exploratory testing, test cases, defect reports and traceability.</p><span class="project-pending">Project page planned</span></article>
         </div>
+      </div>
     </section>
-
-    <section id="certifications-learning" aria-labelledby="certifications-learning-heading">
-        <div class="container">
-
-            <h2 id="certifications-learning-heading">Certifications & Learning</h2>
-
-            <ul>
-                <li>Continuous Learning in Playwright Automation</li>
-                <li>GitHub Actions CI/CD</li>
-                <li>Quality Engineering Practices</li>
-                <li>Release Governance and Quality Gates</li>
-            </ul>
-
-            <p>
-                I am currently pursuing additional certifications and staying up-to-date with the latest trends and best practices in quality engineering and automation.
-            </p>
-
+    <section class="home-section" id="clients" aria-labelledby="clients-heading">
+      <div class="container">
+        <div class="section-intro">
+          <div><p class="eyebrow">Client collaborations</p><h2 id="clients-heading">Client work &amp; case studies</h2></div>
+          <p>Client case studies will be shared when publication is permitted, with a focus on the challenge, work delivered and verified results.</p>
         </div>
-    </section>
-
-    <section id="stack" aria-labelledby="stack-heading">
-        <div class="container">
-
-            <h2 id="stack-heading">Technical Stack</h2>
-
-            <div class="grid">
-
-                <div class="card">
-                    <h3>Automation</h3>
-                    <ul>
-                        <li>Playwright</li>
-                        <li>Selenium</li>
-                        <li>JavaScript</li>
-                        <li>TypeScript</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h3>CI/CD</h3>
-                    <ul>
-                        <li>GitHub Actions</li>
-                        <li>Jenkins</li>
-                        <li>GitLab CI/CD</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h3>Reporting</h3>
-                    <ul>
-                        <li>Allure</li>
-                        <li>Dashboards</li>
-                        <li>Quality Metrics</li>
-                        <li>Release Reporting</li>
-                    </ul>
-                </div>
-
-                <div class="card">
-                    <h3>Tools</h3>
-                    <ul>
-                        <li>Git</li>
-                        <li>Jira</li>
-                        <li>Slack</li>
-                        <li>GitHub</li>
-                    </ul>
-                </div>
-
-            </div>
-
+        <!-- Publish only approved case studies. Add article cards here when available; see docs/portfolio-maintenance.md. -->
+        <div class="client-panel">
+          <div><h3>Let's build your next quality improvement.</h3><p>Looking for a QA partner to create automation, strengthen your regression strategy, or improve release reporting? Tell me what your team needs.</p></div>
+          <a class="home-button green-button" href="#contact">Start a conversation <span aria-hidden="true">↗</span></a>
         </div>
+      </div>
     </section>
-
-    <section id="knowledge" aria-labelledby="knowledge-heading">
-        <div class="container">
-
-            <h2 id="knowledge-heading">Knowledge Areas</h2>
-
-            <div class="grid">
-
-                <div class="card">
-                    <h3>Quality Engineering</h3>
-                    <p>
-                        Test strategy, test design,
-                        quality governance, and release readiness.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Test Automation</h3>
-                    <p>
-                        Framework architecture, POM,
-                        CI/CD integration, and automated validation.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Analytics</h3>
-                    <p>
-                        Quality scoring, historical trend analysis,
-                        risk reporting, and release recommendations.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>DevOps</h3>
-                    <p>
-                        Workflow automation,
-                        deployment validation,
-                        notifications,
-                        and release governance.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
+    <section class="home-section process-section" id="approach" aria-labelledby="approach-heading">
+      <div class="container">
+        <div class="section-intro"><div><p class="eyebrow">Working together</p><h2 id="approach-heading">A practical approach to QA</h2></div><p>Scoped, collaborative quality improvement with repeatable deliverables.</p></div>
+        <ol class="process-grid">
+          <li><span>01</span><h3>Discover</h3><p>Understand your product, release risks, testing gaps and goals.</p></li>
+          <li><span>02</span><h3>Plan</h3><p>Agree on priorities, deliverables, tooling and success criteria.</p></li>
+          <li><span>03</span><h3>Deliver</h3><p>Build the agreed testing solution, validate it and document it.</p></li>
+          <li><span>04</span><h3>Improve</h3><p>Review evidence with your team and identify the next priorities.</p></li>
+        </ol>
+      </div>
     </section>
-
-    <section id="portfolio" aria-labelledby="portfolio-heading">
-        <div class="container">
-
-            <h2 id="portfolio-heading">QA Automation Portfolio</h2>
-
-            <p>
-                A collection of automation frameworks, reporting
-                solutions, quality governance implementations,
-                and CI/CD integrations built using modern QA
-                engineering practices.
-            </p>
-
-            <div class="grid">
-
-                <div class="card">
-                    <h3>🎭 Playwright JavaScript Automation Framework</h3>
-
-                    <p>
-                        Enterprise-style Playwright JavaScript framework
-                        using Page Object Model, GitHub Actions,
-                        Allure Reporting, Release Governance,
-                        Quality Gates, and Historical Analytics.
-                    </p>
-
-                    <a class="btn"
-                    href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript"
-                    target="_blank" rel="noopener noreferrer">
-                    View Repository <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                </div>
-
-                <div class="card">
-                    <h3>📊 Allure Dashboard</h3>
-
-                    <p>
-                        Explore Playwright test execution reports, including test
-                        statuses, durations, test steps, failure details, and
-                        available attachments. Reports are intended to be published
-                        from official scheduled and release-tag executions.
-                    </p>
-
-                    <a class="btn btn-allure"
-                       href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/allure/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        View Allure Dashboard <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                    <p class="report-note">Publication and live link verification pending.</p>
-                </div>
-
-                <div class="card">
-                    <h3>📈 QA Reporting Portal</h3>
-
-                    <p>
-                        Unified reporting portal designed to showcase automated
-                        test results, quality metrics, historical execution trends,
-                        risk analysis, quality gates, and release governance.
-                    </p>
-
-                    <ul>
-                        <li>End-to-end test results</li>
-                        <li>Reporting integration test results</li>
-                        <li>Reporting portal test results</li>
-                    </ul>
-
-                    <p>
-                        Official reporting is intended to reflect scheduled
-                        and release-tag executions only.
-                    </p>
-
-                    <a class="btn btn-portal"
-                       href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/"
-                       target="_blank"
-                       rel="noopener noreferrer">View QA Reporting Portal <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                    <p class="report-note">Publication and live link verification pending.</p>
-                </div>
-
-                <div class="card">
-                    <h3>⚙ GitHub Actions CI/CD</h3>
-
-                    <p>
-                        Automated pipelines for validation,
-                        quality checks, reporting,
-                        notifications, releases,
-                        and governance workflows.
-                    </p>
-
-                    <a class="btn"
-                    href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions"
-                    target="_blank" rel="noopener noreferrer">
-                    View Workflows <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                </div>
-
-            </div>
-
-        </div>
+    <section class="home-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-layout">
+        <div><p class="eyebrow">About me</p><h2 id="about-heading">Engineering quality, not just executing tests.</h2><p>I am Esteen Valdez, a QA Automation Consultant focused on maintainable frameworks, automated validation, CI/CD integration, quality analytics and release governance. I am expanding my portfolio to demonstrate additional QA testing disciplines.</p><a class="text-link" href="https://linkedin.com/in/esteenvaldez24" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
+        <div class="home-card skill-panel"><h3>Current focus &amp; technical toolkit</h3><dl><div><dt>Automation</dt><dd>Playwright, JavaScript, TypeScript, Selenium</dd></div><div><dt>CI/CD &amp; collaboration</dt><dd>GitHub Actions, Git, Jira, Slack</dd></div><div><dt>Quality intelligence</dt><dd>Allure, quality metrics, risk analysis, release governance</dd></div><div><dt>Portfolio expansion</dt><dd>Robot Framework, Cypress, mobile, API and manual testing (planned projects)</dd></div></dl></div>
+      </div>
     </section>
-
-    <section id="featured-project" aria-labelledby="featured-project-heading">
-        <div class="container">
-
-            <h2 id="featured-project-heading">Featured Project</h2>
-
-            <div class="card">
-
-                <h3>
-                    🎭 Playwright JavaScript Automation Framework
-                </h3>
-
-                <p>
-                    A professional QA automation framework built
-                    using Playwright, JavaScript, GitHub Actions,
-                    Allure Reporting, Slack Notifications,
-                    Quality Gates, Release Governance,
-                    Historical Analytics, and CI/CD integrations.
-                </p>
-
-                <ul>
-                    <li>✅ Page Object Model</li>
-                    <li>✅ GitHub Actions</li>
-                    <li>✅ Allure Reports</li>
-                    <li>✅ Slack Integration</li>
-                    <li>✅ Release Governance</li>
-                    <li>✅ Historical Trends</li>
-                    <li>✅ Quality Gates</li>
-                </ul>
-
-                <a class="btn" href="#framework-architecture">Explore Framework Architecture</a>
-
-            </div>
-
-        </div>
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <div><p class="eyebrow">Get in touch</p><h2 id="contact-heading">Have a QA challenge? Let's discuss it.</h2><p>Share your application, current testing approach, and what you want to improve. We can identify a suitable scope together.</p><div class="home-actions"><a class="home-button coral-button" href="mailto:esteen.portfoliowork@gmail.com?subject=QA%20consulting%20inquiry">Email me <span aria-hidden="true">↗</span></a><a class="home-button light-outline" href="https://linkedin.com/in/esteenvaldez24" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div><p class="contact-email">esteen.portfoliowork@gmail.com</p></div>
+        <aside class="contact-checklist"><h3>Helpful details to include</h3><ul><li>Product or application type</li><li>Current QA workflow and pain points</li><li>Desired outcomes and timeline</li><li>Preferred engagement or scope</li></ul><p>Please avoid sharing passwords or confidential production data in your initial inquiry.</p></aside>
+      </div>
     </section>
-
-    <section id="framework-architecture" aria-labelledby="framework-architecture-heading">
-        <div class="container">
-            <h2 id="framework-architecture-heading">Framework Architecture</h2>
-            <p>How browser tests become execution evidence, quality signals and release governance reports.</p>
-
-            <article class="card architecture-showcase">
-                <h3>Page Object Model</h3>
-                <p>The SauceDemo filter specification separates test orchestration, page interactions, test data and validation. Playwright supplies the browser page to the page objects.</p>
-                <figure class="architecture-figure">
-                    <div class="architecture-steps">
-                        <div class="architecture-node">
-                            <strong>Test specification</strong>
-                            <code>tests/sauce-demo/filter.spec.js</code>
-                            <p>Defines tagged filter scenarios and orchestrates the test.</p>
-                        </div>
-                        <div class="architecture-arrow" aria-hidden="true">↓</div>
-                        <div class="architecture-branches">
-                            <div class="architecture-node">
-                                <strong>Page objects</strong>
-                                <code>LoginPage · InventoryPage</code>
-                                <p>Login, filter selection and product retrieval.</p>
-                            </div>
-                            <div class="architecture-node">
-                                <strong>Test data</strong>
-                                <code>filterOptions</code>
-                                <p>Reusable filter values.</p>
-                            </div>
-                            <div class="architecture-node">
-                                <strong>Validation</strong>
-                                <code>InventoryValidation</code>
-                                <p>Checks the selected filter and item order.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <figcaption>Example based on the filter specification in the reviewed repository snapshot. Page objects, data and validation are dependencies of the test, not sequential pipeline stages.</figcaption>
-                </figure>
-
-                <h3>Validation and quality intelligence pipeline</h3>
-                <p>The regular Playwright validation workflow runs application tests and generates reporting datasets. Report generation, release policy and application deployment authorization are different responsibilities.</p>
-                <figure class="architecture-figure">
-                    <div class="architecture-steps">
-                        <div class="architecture-node">
-                            <strong>CI/CD validation</strong>
-                            <code>playwright-test.yml</code>
-                            <p>Push, pull request and manual validation; execute Playwright tests.</p>
-                        </div>
-                        <div class="architecture-arrow" aria-hidden="true">↓</div>
-                        <div class="architecture-node">
-                            <strong>Execution evidence</strong>
-                            <code>playwright-report/results.json · allure-results/</code>
-                            <p>Structured Playwright results and separate Allure evidence.</p>
-                        </div>
-                        <div class="architecture-arrow" aria-hidden="true">↓</div>
-                        <div class="architecture-branches architecture-two">
-                            <div class="architecture-lane">
-                                <h4>Structured reporting</h4>
-                                <ol class="architecture-list">
-                                    <li><strong>Analytics and risk</strong><span>Execution metrics, historical trends, module health, risk and release readiness.</span></li>
-                                    <li><strong>Quality gate evaluation</strong><span>Evaluate configured criteria and retain the decision as a separate result.</span></li>
-                                    <li><strong>Release governance</strong><span>Combine quality evidence and policy decisions. Enforcement is distinct from report generation.</span></li>
-                                    <li><strong>Dashboard data adapter</strong><span>Normalize reports into <code>site/data/dashboard.json</code> and validate the frontend contract where enabled.</span></li>
-                                </ol>
-                            </div>
-                            <div class="architecture-lane">
-                                <h4>Allure reporting</h4>
-                                <ol class="architecture-list">
-                                    <li><strong>Collect Allure results</strong><span>Test statuses, steps and available evidence attachments.</span></li>
-                                    <li><strong>Generate HTML</strong><span>Allure CLI transforms results into <code>allure-report/</code> when results exist.</span></li>
-                                    <li><strong>Retain report artifact</strong><span>Execution-level report evidence for investigation.</span></li>
-                                </ol>
-                            </div>
-                        </div>
-                    </div>
-                    <figcaption>Logical data flow, not an exact GitHub Actions job dependency graph. The governance report informs release review; the QA portal does not authorize or automatically deploy applications.</figcaption>
-                </figure>
-
-                <h3>Official execution and publication</h3>
-                <figure class="architecture-figure">
-                    <div class="architecture-steps">
-                        <div class="architecture-node">
-                            <strong>Scheduled run or release tag (v*)</strong>
-                            <code>official-reporting.yml</code>
-                            <p>Validate official execution, publication and historical-retention eligibility; verify source revision.</p>
-                        </div>
-                        <div class="architecture-arrow" aria-hidden="true">↓</div>
-                        <div class="architecture-branches">
-                            <div class="architecture-node"><strong>End-to-end</strong><p>Playwright results, analytics, standardized report and Allure HTML when available.</p></div>
-                            <div class="architecture-node"><strong>Reporting integration</strong><p>Reporting pipeline and data-consistency validation; standardized report.</p></div>
-                            <div class="architecture-node"><strong>Reporting portal</strong><p>Portal regression validation; standardized report.</p></div>
-                        </div>
-                        <p class="architecture-shared"><code>reusable-official-suite.yml</code> runs the three suite jobs against the selected revision.</p>
-                        <div class="architecture-arrow" aria-hidden="true">↓</div>
-                        <div class="architecture-node">
-                            <strong>Aggregate official suite artifacts</strong>
-                            <code>multi-suite-manifest.json</code>
-                            <p>Record suite status, availability, source identity and reporting readiness.</p>
-                        </div>
-                        <div class="architecture-arrow" aria-hidden="true">↓</div>
-                        <div class="architecture-planned">
-                            <h4>Target publication and history</h4>
-                            <p>Validated official datasets and report artifacts are intended to feed the public reporting platforms and official history. This final integration is not verified as deployed.</p>
-                            <div class="architecture-branches architecture-two">
-                                <div class="architecture-node"><strong>QA Reporting Portal</strong><p>Unified execution results, trends, analytics and governance.</p></div>
-                                <div class="architecture-node"><strong>Allure Dashboard</strong><p>Detailed execution evidence from official end-to-end runs.</p></div>
-                            </div>
-                        </div>
-                    </div>
-                    <figcaption>Solid nodes represent components present in the reviewed snapshot; the dashed publication area represents the intended official-only publishing integration, not verified production behavior.</figcaption>
-                </figure>
-
-                <aside class="architecture-status" aria-label="Publication status">
-                    <h3>Publication status in reviewed snapshot</h3>
-                    <ul>
-                        <li>The official workflow aggregates suite artifacts and generates a manifest.</li>
-                        <li>The GitHub Pages deployment job is disabled while official dashboard publication is being developed.</li>
-                        <li>A separate Allure workflow has a manual publication path; the official-only hosting and history strategy still needs verification.</li>
-                    </ul>
-                </aside>
-
-                <h3>Architecture documentation</h3>
-                <p>Explore component responsibilities, source file mappings, reporting boundaries and verification notes.</p>
-                <div class="architecture-actions">
-                    <a class="btn" href="docs/framework-architecture.md" download>Download architecture guide</a>
-                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/blob/main/docs/reporting/dashboard-architecture.md" target="_blank" rel="noopener noreferrer">Repository dashboard architecture <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions" target="_blank" rel="noopener noreferrer">View CI/CD workflows <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                </div>
-            </article>
-        </div>
-    </section>
-
-    <section id="project-status" aria-labelledby="project-status-heading">
-        <div class="container">
-            <h2 id="project-status-heading">Project Release &amp; Execution Status</h2>
-            <p>Release information, GitHub Actions status and published official test evidence are retrieved independently.</p>
-            <div class="grid project-status-grid">
-                <article class="card status-card">
-                    <h3>Latest stable release</h3>
-                    <p id="release-version" class="status-value">Unavailable</p>
-                    <p id="release-detail" class="status-description">Release information has not been retrieved.</p>
-                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/releases" target="_blank" rel="noopener noreferrer">Release notes <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                </article>
-                <article class="card status-card">
-                    <h3>Official reporting workflow</h3>
-                    <p><span id="workflow-status" class="status-pill" data-tone="neutral">Unavailable</span></p>
-                    <p id="workflow-detail" class="status-description">Workflow status has not been retrieved.</p>
-                    <a class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions/workflows/official-reporting.yml" target="_blank" rel="noopener noreferrer">View official workflow <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                </article>
-                <article class="card status-card status-publication">
-                    <h3>Latest published official test evidence</h3>
-                    <p><span id="publication-status" class="status-pill" data-tone="neutral">Unavailable</span></p>
-                    <p id="publication-detail" class="status-description">No verified published execution data retrieved.</p>
-                    <dl class="status-facts">
-                        <div><dt>Execution type</dt><dd id="publication-type">—</dd></div>
-                        <div><dt>Run / attempt</dt><dd id="publication-run">—</dd></div>
-                        <div><dt>Release tag</dt><dd id="publication-tag">—</dd></div>
-                        <div><dt>First suite start (UTC)</dt><dd id="publication-start">—</dd></div>
-                        <div><dt>Last suite completion (UTC)</dt><dd id="publication-end">—</dd></div>
-                        <div><dt>Dataset preparation (UTC)</dt><dd id="publication-prepared">—</dd></div>
-                    </dl>
-                    <ul class="status-suite-list" aria-label="Official suite results">
-                        <li>End-to-end <strong id="suite-end-to-end">Unavailable</strong></li>
-                        <li>Reporting integration <strong id="suite-reporting-integration">Unavailable</strong></li>
-                        <li>Reporting portal <strong id="suite-reporting-portal">Unavailable</strong></li>
-                    </ul>
-                    <div class="architecture-actions">
-                        <a class="btn btn-portal" href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/" target="_blank" rel="noopener noreferrer">QA Reporting Portal <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                        <a class="btn btn-allure" href="https://esteen-portfoliowork.github.io/ui-automation-playwright-javascript/allure/" target="_blank" rel="noopener noreferrer">Allure Dashboard <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                        <a id="publication-link" class="btn" href="https://github.com/esteen-portfoliowork/ui-automation-playwright-javascript/actions/workflows/official-reporting.yml" target="_blank" rel="noopener noreferrer" hidden>View source run <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                    </div>
-                </article>
-            </div>
-            <p id="status-freshness" class="status-description" role="status" aria-live="polite">Status retrieval requires JavaScript and public data sources. Links remain available.</p>
-            <div class="status-controls">
-                <button id="status-refresh" class="btn" type="button" hidden>Refresh status</button>
-                <a href="docs/project-status.md" download>Download status integration guide</a>
-            </div>
-        </div>
-    </section>
-
-    <section id="services" aria-labelledby="services-heading">
-        <div class="container">
-
-            <h2 id="services-heading">How I Can Help</h2>
-
-            <div class="grid">
-
-                <div class="card">
-                    <h3>Test Automation Frameworks</h3>
-                    <p>
-                        Design and implementation of scalable Playwright and Selenium automation frameworks.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>CI/CD Integration</h3>
-                    <p>
-                        GitHub Actions, Jenkins, and GitLab integration for automated testing pipelines.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Quality Engineering</h3>
-                    <p>
-                        Quality Gates, Release Governance, Risk Analysis, and Release Readiness solutions.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <h3>Reporting & Analytics</h3>
-                    <p>
-                        Allure Reporting, Dashboards, Historical Trends, and Quality Metrics.
-                    </p>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <section id="currently-exploring" aria-labelledby="currently-exploring-heading">
-        <div class="container">
-
-            <h2 id="currently-exploring-heading">Currently Exploring</h2>
-
-            <ul>
-                <li>Advanced Playwright Framework Design</li>
-                <li>Quality Intelligence Platforms</li>
-                <li>Release Governance Automation</li>
-                <li>Enterprise Reporting Solutions</li>
-                <li>GitHub Pages Dashboards</li>
-            </ul>
-
-        </div>
-    </section>
-
-    <section id="portfolio-highlights" aria-labelledby="portfolio-highlights-heading">
-        <div class="container">
-
-            <h2 id="portfolio-highlights-heading">Portfolio Highlights</h2>
-
-            <div class="grid">
-
-                <div class="card">
-                    <h3>✅ Playwright Framework</h3>
-                </div>
-
-                <div class="card">
-                    <h3>✅ GitHub Actions CI/CD</h3>
-                </div>
-
-                <div class="card">
-                    <h3>✅ Quality Gates</h3>
-                </div>
-
-                <div class="card">
-                    <h3>✅ Release Governance</h3>
-                </div>
-
-                <div class="card">
-                    <h3>✅ Risk Analysis</h3>
-                </div>
-
-                <div class="card">
-                    <h3>✅ Historical Trend Analytics</h3>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <section id="portfolio-roadmap" aria-labelledby="portfolio-roadmap-heading">
-        <div class="container">
-
-            <h2 id="portfolio-roadmap-heading">Current Portfolio Roadmap</h2>
-
-            <div class="grid">
-
-                <div class="card">
-                    <h3>✅ Playwright Automation Framework</h3>
-                </div>
-
-                <div class="card">
-                    <h3>✅ Quality Gates</h3>
-                </div>
-
-                <div class="card">
-                    <h3>✅ Release Governance</h3>
-                </div>
-
-                <div class="card">
-                    <h3>🚧 Advanced Reporting Dashboard</h3>
-                </div>
-
-                <div class="card">
-                    <h3>🚧 Jenkins Integration</h3>
-                </div>
-
-                <div class="card">
-                    <h3>🚧 GitLab Integration</h3>
-                </div>
-
-            </div>
-
-        </div>
-    </section>
-
-    <section id="opportunities" aria-labelledby="opportunities-heading">
-        <div class="container">
-
-            <div class="card">
-
-                <h2 id="opportunities-heading">Open to Opportunities</h2>
-
-                <p>
-                    I am interested in QA Automation,
-                    Quality Engineering, Test Automation Framework Development,
-                    CI/CD Automation, and Quality Analytics opportunities.
-
-                    Open to collaboration, consulting engagements,
-                    and full-time roles focused on software quality and automation.
-                </p>
-
-            </div>
-
-        </div>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-heading">
-        <div class="container">
-
-            <h2 id="contact-heading">Let's Work Together</h2>
-
-            <p>
-                Looking for support in Test Automation, Playwright Framework Development,
-                CI/CD Integration, Reporting Solutions, or Quality Engineering improvements?
-            </p>
-
-            <p>
-                Feel free to connect with me.
-            </p>
-
-            <div class="card">
-
-                <p>
-                    📧 Email:
-                    esteen.portfoliowork@gmail.com
-                </p>
-
-                <p>
-                    💼 LinkedIn:
-                    <a href="https://linkedin.com/in/esteenvaldez24" target="_blank" rel="noopener noreferrer">
-                        linkedin.com/in/esteenvaldez24 <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                </p>
-
-                <p>
-                    🐙 GitHub:
-                    <a href="https://github.com/esteen-portfoliowork" target="_blank" rel="noopener noreferrer">
-                        github.com/esteen-portfoliowork <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>
-                </p>
-
-            </div>
-
-        </div>
-    </section>
-
-    </main>
-
-    <footer>
-
-        <p>
-            © 2026 Esteen Valdez | QA Automation Consultant
-        </p>
-
-    </footer>
-
+  </main>
+  <footer class="home-footer"><div class="container"><span>© 2026 Esteen Valdez · QA Automation Consultant</span><a href="https://github.com/esteen-portfoliowork" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></div></footer>
 </body>
-
 </html>
